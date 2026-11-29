@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-11-28T01:50:18Z",
+  "generated_at": "2026-11-29T01:49:01Z",
   "profile": {
     "username": "kothiclub",
     "name": "Kothi Club",
-    "followers": 66903,
+    "followers": 66937,
     "media_count": 39
   },
   "platforms": {
-    "instagram": 66903,
+    "instagram": 66937,
     "facebook": 94865,
     "youtube": null
   },
   "last_30_days": {
-    "views": 172009,
-    "reach": 106651,
-    "accounts_engaged": 4046,
-    "total_interactions": 5552
+    "views": 178203,
+    "reach": 111336,
+    "accounts_engaged": 4219,
+    "total_interactions": 5804
   },
   "averages": {
-    "reel_views": 170786,
-    "reel_reach": 132844,
-    "engagement_rate": 8.69,
-    "reel_shares": 2929,
+    "reel_views": 173768,
+    "reel_reach": 135096,
+    "engagement_rate": 8.61,
+    "reel_shares": 2953,
     "reels_counted": 12
   },
   "top_reels": [
@@ -31,13 +31,13 @@
       "type": "VIDEO",
       "posted": "2026-07-23T18:01:08+0000",
       "caption": "Virat Kohli built an 8-acre home with no television. On purpose.",
-      "views": 1564268,
+      "views": 1564691,
       "reach": 1223745,
-      "likes": 79044,
+      "likes": 79042,
       "comments": 250,
-      "saves": 15538,
-      "shares": 33555,
-      "interactions": 129375,
+      "saves": 15537,
+      "shares": 33557,
+      "interactions": 129373,
       "thumb": "media/18157174870471807.jpg"
     },
     {
@@ -46,8 +46,8 @@
       "type": "VIDEO",
       "posted": "2026-07-06T15:06:25+0000",
       "caption": "This is a real middle-class Indian home watch what ₹0 of imagination can do. 🏠",
-      "views": 105988,
-      "reach": 78411,
+      "views": 106175,
+      "reach": 78550,
       "likes": 573,
       "comments": 11,
       "saves": 105,
@@ -61,7 +61,7 @@
       "type": "VIDEO",
       "posted": "2026-07-10T17:06:56+0000",
       "caption": "This room transformation ( Visually representing only )",
-      "views": 80476,
+      "views": 80505,
       "reach": 53519,
       "likes": 446,
       "comments": 7,
@@ -76,13 +76,13 @@
       "type": "VIDEO",
       "posted": "2026-11-25T16:11:04+0000",
       "caption": "Sonam Kapoor put a steel balti inside her home, On purpose.",
-      "views": 58862,
-      "reach": 46550,
-      "likes": 757,
-      "comments": 32,
-      "saves": 247,
-      "shares": 313,
-      "interactions": 1374,
+      "views": 63356,
+      "reach": 50559,
+      "likes": 822,
+      "comments": 36,
+      "saves": 268,
+      "shares": 344,
+      "interactions": 1500,
       "thumb": "media/18033943196880569.jpg"
     },
     {
@@ -91,13 +91,13 @@
       "type": "VIDEO",
       "posted": "2026-06-14T12:10:49+0000",
       "caption": "That’s showing in her living room used to mean your home, had arrived. The Jhula.",
-      "views": 57237,
-      "reach": 46043,
-      "likes": 1174,
+      "views": 57265,
+      "reach": 46064,
+      "likes": 1175,
       "comments": 2,
       "saves": 301,
       "shares": 500,
-      "interactions": 1988,
+      "interactions": 1989,
       "thumb": "media/18068003189394597.jpg"
     },
     {
@@ -106,7 +106,7 @@
       "type": "VIDEO",
       "posted": "2026-07-07T16:32:25+0000",
       "caption": "Which one is your favourite?",
-      "views": 56489,
+      "views": 56511,
       "reach": 46442,
       "likes": 405,
       "comments": 12,
@@ -123,13 +123,13 @@
       "type": "CAROUSEL_ALBUM",
       "posted": "2026-10-23T16:43:44+0000",
       "caption": "Saif Ali Khan bought back his own home. On purpose.",
-      "views": 911520,
+      "views": 911541,
       "reach": 599372,
-      "likes": 10972,
-      "comments": 81,
-      "saves": 2684,
+      "likes": 10973,
+      "comments": 80,
+      "saves": 2682,
       "shares": 1975,
-      "interactions": 15804,
+      "interactions": 15802,
       "thumb": "media/18128958244830058.jpg"
     },
     {
@@ -138,7 +138,7 @@
       "type": "CAROUSEL_ALBUM",
       "posted": "2026-10-13T17:00:13+0000",
       "caption": "Jackie Shroff built a forest inside his home. On purpose.",
-      "views": 179321,
+      "views": 179329,
       "reach": 120375,
       "likes": 2392,
       "comments": 49,
@@ -153,7 +153,7 @@
       "type": "CAROUSEL_ALBUM",
       "posted": "2026-07-12T16:32:04+0000",
       "caption": "10 beautiful things from old Indian homes that quietly disappearing.",
-      "views": 25577,
+      "views": 25578,
       "reach": 15334,
       "likes": 443,
       "comments": 16,
@@ -168,13 +168,13 @@
       "type": "CAROUSEL_ALBUM",
       "posted": "2026-10-06T12:53:42+0000",
       "caption": "Old Bombay vs Mumbai today: 6 things our homes quietly lost.",
-      "views": 24773,
+      "views": 24778,
       "reach": 15088,
-      "likes": 954,
+      "likes": 953,
       "comments": 9,
       "saves": 308,
       "shares": 212,
-      "interactions": 1505,
+      "interactions": 1504,
       "thumb": "media/18103270292369115.jpg"
     },
     {
@@ -183,7 +183,7 @@
       "type": "CAROUSEL_ALBUM",
       "posted": "2026-10-07T13:23:07+0000",
       "caption": "Delhi’s sexiest room was on the roof.",
-      "views": 11653,
+      "views": 11661,
       "reach": 6076,
       "likes": 99,
       "comments": 5,
@@ -198,8 +198,8 @@
       "type": "CAROUSEL_ALBUM",
       "posted": "2026-11-05T16:24:48+0000",
       "caption": "Heard there’s a new electric diya out this Diwali.",
-      "views": 7304,
-      "reach": 3549,
+      "views": 7318,
+      "reach": 3555,
       "likes": 125,
       "comments": 21,
       "saves": 8,
@@ -212,7 +212,7 @@
     "gender": [
       {
         "label": "Women",
-        "share": 46.2
+        "share": 46.3
       },
       {
         "label": "Men",
@@ -234,7 +234,7 @@
       },
       {
         "label": "25-34",
-        "share": 34.4
+        "share": 34.3
       },
       {
         "label": "35-44",
@@ -256,11 +256,11 @@
     "cities": [
       {
         "label": "Mumbai",
-        "share": 9.7
+        "share": 9.8
       },
       {
         "label": "Bengaluru",
-        "share": 7.9
+        "share": 8.0
       },
       {
         "label": "Delhi",
@@ -268,7 +268,7 @@
       },
       {
         "label": "Lahore",
-        "share": 7.0
+        "share": 7.1
       },
       {
         "label": "Karachi",
