@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-11-29T01:49:01Z",
+  "generated_at": "2026-11-30T01:54:43Z",
   "profile": {
     "username": "kothiclub",
     "name": "Kothi Club",
-    "followers": 66937,
+    "followers": 66950,
     "media_count": 39
   },
   "platforms": {
-    "instagram": 66937,
+    "instagram": 66950,
     "facebook": 94865,
     "youtube": null
   },
   "last_30_days": {
-    "views": 178203,
-    "reach": 111336,
-    "accounts_engaged": 4219,
-    "total_interactions": 5804
+    "views": 182648,
+    "reach": 115037,
+    "accounts_engaged": 4374,
+    "total_interactions": 6016
   },
   "averages": {
-    "reel_views": 173768,
-    "reel_reach": 135096,
-    "engagement_rate": 8.61,
-    "reel_shares": 2953,
+    "reel_views": 174298,
+    "reel_reach": 135657,
+    "engagement_rate": 8.48,
+    "reel_shares": 2920,
     "reels_counted": 12
   },
   "top_reels": [
@@ -31,13 +31,13 @@
       "type": "VIDEO",
       "posted": "2026-07-23T18:01:08+0000",
       "caption": "Virat Kohli built an 8-acre home with no television. On purpose.",
-      "views": 1564691,
+      "views": 1565133,
       "reach": 1223745,
-      "likes": 79042,
+      "likes": 79049,
       "comments": 250,
-      "saves": 15537,
-      "shares": 33557,
-      "interactions": 129373,
+      "saves": 15545,
+      "shares": 33565,
+      "interactions": 129398,
       "thumb": "media/18157174870471807.jpg"
     },
     {
@@ -46,13 +46,13 @@
       "type": "VIDEO",
       "posted": "2026-07-06T15:06:25+0000",
       "caption": "This is a real middle-class Indian home watch what ₹0 of imagination can do. 🏠",
-      "views": 106175,
-      "reach": 78550,
-      "likes": 573,
+      "views": 106385,
+      "reach": 78554,
+      "likes": 576,
       "comments": 11,
       "saves": 105,
-      "shares": 91,
-      "interactions": 789,
+      "shares": 92,
+      "interactions": 793,
       "thumb": "media/18130315657715673.jpg"
     },
     {
@@ -61,7 +61,7 @@
       "type": "VIDEO",
       "posted": "2026-07-10T17:06:56+0000",
       "caption": "This room transformation ( Visually representing only )",
-      "views": 80505,
+      "views": 80535,
       "reach": 53519,
       "likes": 446,
       "comments": 7,
@@ -76,13 +76,13 @@
       "type": "VIDEO",
       "posted": "2026-11-25T16:11:04+0000",
       "caption": "Sonam Kapoor put a steel balti inside her home, On purpose.",
-      "views": 63356,
-      "reach": 50559,
-      "likes": 822,
-      "comments": 36,
-      "saves": 268,
-      "shares": 344,
-      "interactions": 1500,
+      "views": 67336,
+      "reach": 54067,
+      "likes": 894,
+      "comments": 41,
+      "saves": 288,
+      "shares": 366,
+      "interactions": 1620,
       "thumb": "media/18033943196880569.jpg"
     },
     {
@@ -91,29 +91,29 @@
       "type": "VIDEO",
       "posted": "2026-06-14T12:10:49+0000",
       "caption": "That’s showing in her living room used to mean your home, had arrived. The Jhula.",
-      "views": 57265,
-      "reach": 46064,
-      "likes": 1175,
+      "views": 57287,
+      "reach": 46082,
+      "likes": 1176,
       "comments": 2,
       "saves": 301,
       "shares": 500,
-      "interactions": 1989,
+      "interactions": 1990,
       "thumb": "media/18068003189394597.jpg"
     },
     {
-      "id": "17884933713435160",
-      "permalink": "https://www.instagram.com/reel/Daf5tmqTN-w/",
+      "id": "18127292690010493",
+      "permalink": "https://www.instagram.com/reel/DgNovVLzrGc/",
       "type": "VIDEO",
-      "posted": "2026-07-07T16:32:25+0000",
-      "caption": "Which one is your favourite?",
-      "views": 56511,
-      "reach": 46442,
-      "likes": 405,
-      "comments": 12,
-      "saves": 430,
-      "shares": 337,
-      "interactions": 1191,
-      "thumb": "media/17884933713435160.jpg"
+      "posted": "2026-11-26T17:27:50+0000",
+      "caption": "Sonakshi Sinha hide her bed inside a wall. On purpose.",
+      "views": 56987,
+      "reach": 43378,
+      "likes": 895,
+      "comments": 20,
+      "saves": 234,
+      "shares": 165,
+      "interactions": 1327,
+      "thumb": "media/18127292690010493.jpg"
     }
   ],
   "top_posts": [
@@ -123,13 +123,13 @@
       "type": "CAROUSEL_ALBUM",
       "posted": "2026-10-23T16:43:44+0000",
       "caption": "Saif Ali Khan bought back his own home. On purpose.",
-      "views": 911541,
+      "views": 911561,
       "reach": 599372,
-      "likes": 10973,
+      "likes": 10974,
       "comments": 80,
       "saves": 2682,
       "shares": 1975,
-      "interactions": 15802,
+      "interactions": 15803,
       "thumb": "media/18128958244830058.jpg"
     },
     {
@@ -138,13 +138,13 @@
       "type": "CAROUSEL_ALBUM",
       "posted": "2026-10-13T17:00:13+0000",
       "caption": "Jackie Shroff built a forest inside his home. On purpose.",
-      "views": 179329,
+      "views": 179343,
       "reach": 120375,
-      "likes": 2392,
+      "likes": 2391,
       "comments": 49,
       "saves": 381,
       "shares": 563,
-      "interactions": 3428,
+      "interactions": 3427,
       "thumb": "media/18096598103401136.jpg"
     },
     {
@@ -153,7 +153,7 @@
       "type": "CAROUSEL_ALBUM",
       "posted": "2026-07-12T16:32:04+0000",
       "caption": "10 beautiful things from old Indian homes that quietly disappearing.",
-      "views": 25578,
+      "views": 25580,
       "reach": 15334,
       "likes": 443,
       "comments": 16,
@@ -168,7 +168,7 @@
       "type": "CAROUSEL_ALBUM",
       "posted": "2026-10-06T12:53:42+0000",
       "caption": "Old Bombay vs Mumbai today: 6 things our homes quietly lost.",
-      "views": 24778,
+      "views": 24789,
       "reach": 15088,
       "likes": 953,
       "comments": 9,
@@ -183,7 +183,7 @@
       "type": "CAROUSEL_ALBUM",
       "posted": "2026-10-07T13:23:07+0000",
       "caption": "Delhi’s sexiest room was on the roof.",
-      "views": 11661,
+      "views": 11665,
       "reach": 6076,
       "likes": 99,
       "comments": 5,
@@ -198,7 +198,7 @@
       "type": "CAROUSEL_ALBUM",
       "posted": "2026-11-05T16:24:48+0000",
       "caption": "Heard there’s a new electric diya out this Diwali.",
-      "views": 7318,
+      "views": 7329,
       "reach": 3555,
       "likes": 125,
       "comments": 21,
@@ -216,7 +216,7 @@
       },
       {
         "label": "Men",
-        "share": 40.3
+        "share": 40.2
       },
       {
         "label": "Not specified",
@@ -242,7 +242,7 @@
       },
       {
         "label": "45-54",
-        "share": 16.6
+        "share": 16.7
       },
       {
         "label": "55-64",
@@ -268,7 +268,7 @@
       },
       {
         "label": "Lahore",
-        "share": 7.1
+        "share": 7.0
       },
       {
         "label": "Karachi",
