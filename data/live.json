@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-21T01:56:12Z",
+  "generated_at": "2026-12-22T06:56:03Z",
   "profile": {
     "username": "kothiclub",
     "name": "Kothi Club",
-    "followers": 66855,
+    "followers": 66834,
     "media_count": 41
   },
   "platforms": {
-    "instagram": 66855,
+    "instagram": 66834,
     "facebook": 94865,
     "youtube": null
   },
   "last_30_days": {
-    "views": 201675,
-    "reach": 128289,
-    "accounts_engaged": 5284,
-    "total_interactions": 6474
+    "views": 202216,
+    "reach": 129232,
+    "accounts_engaged": 5296,
+    "total_interactions": 6493
   },
   "averages": {
-    "reel_views": 171832,
-    "reel_reach": 133390,
-    "engagement_rate": 8.65,
-    "reel_shares": 2956,
+    "reel_views": 171957,
+    "reel_reach": 133615,
+    "engagement_rate": 8.64,
+    "reel_shares": 2958,
     "reels_counted": 12
   },
   "top_reels": [
@@ -31,13 +31,13 @@
       "type": "VIDEO",
       "posted": "2026-07-23T18:01:08+0000",
       "caption": "Virat Kohli built an 8-acre home with no television. On purpose.",
-      "views": 1576286,
-      "reach": 1230004,
-      "likes": 79104,
+      "views": 1577544,
+      "reach": 1232452,
+      "likes": 79126,
       "comments": 249,
-      "saves": 15644,
-      "shares": 33808,
-      "interactions": 129800,
+      "saves": 15658,
+      "shares": 33826,
+      "interactions": 129856,
       "thumb": "media/18157174870471807.jpg"
     },
     {
@@ -46,7 +46,7 @@
       "type": "VIDEO",
       "posted": "2026-07-06T15:06:25+0000",
       "caption": "This is a real middle-class Indian home watch what ₹0 of imagination can do. 🏠",
-      "views": 108732,
+      "views": 108798,
       "reach": 79836,
       "likes": 591,
       "comments": 12,
@@ -61,13 +61,13 @@
       "type": "VIDEO",
       "posted": "2026-11-25T16:11:04+0000",
       "caption": "Sonam Kapoor put a steel balti inside her home, On purpose.",
-      "views": 82134,
-      "reach": 64973,
+      "views": 82209,
+      "reach": 65147,
       "likes": 1155,
       "comments": 44,
-      "saves": 403,
-      "shares": 540,
-      "interactions": 2180,
+      "saves": 406,
+      "shares": 541,
+      "interactions": 2184,
       "thumb": "media/18033943196880569.jpg"
     },
     {
@@ -76,7 +76,7 @@
       "type": "VIDEO",
       "posted": "2026-07-10T17:06:56+0000",
       "caption": "This room transformation ( Visually representing only )",
-      "views": 80761,
+      "views": 80764,
       "reach": 53648,
       "likes": 445,
       "comments": 7,
@@ -91,8 +91,8 @@
       "type": "VIDEO",
       "posted": "2026-11-26T17:27:50+0000",
       "caption": "Sonakshi Sinha hide her bed inside a wall. On purpose.",
-      "views": 64169,
-      "reach": 48534,
+      "views": 64197,
+      "reach": 48582,
       "likes": 1048,
       "comments": 20,
       "saves": 276,
@@ -106,8 +106,8 @@
       "type": "VIDEO",
       "posted": "2026-06-14T12:10:49+0000",
       "caption": "That’s showing in her living room used to mean your home, had arrived. The Jhula.",
-      "views": 57607,
-      "reach": 46366,
+      "views": 57611,
+      "reach": 46371,
       "likes": 1183,
       "comments": 2,
       "saves": 305,
@@ -123,11 +123,11 @@
       "type": "CAROUSEL_ALBUM",
       "posted": "2026-10-23T16:43:44+0000",
       "caption": "Saif Ali Khan bought back his own home. On purpose.",
-      "views": 911845,
-      "reach": 601818,
-      "likes": 11020,
+      "views": 911858,
+      "reach": 603460,
+      "likes": 11019,
       "comments": 80,
-      "saves": 2698,
+      "saves": 2699,
       "shares": 2003,
       "interactions": 15892,
       "thumb": "media/18128958244830058.jpg"
@@ -138,13 +138,13 @@
       "type": "CAROUSEL_ALBUM",
       "posted": "2026-10-13T17:00:13+0000",
       "caption": "Jackie Shroff built a forest inside his home. On purpose.",
-      "views": 179437,
+      "views": 179441,
       "reach": 120448,
-      "likes": 2395,
+      "likes": 2396,
       "comments": 49,
       "saves": 381,
       "shares": 563,
-      "interactions": 3431,
+      "interactions": 3432,
       "thumb": "media/18096598103401136.jpg"
     },
     {
@@ -153,7 +153,7 @@
       "type": "CAROUSEL_ALBUM",
       "posted": "2026-07-12T16:32:04+0000",
       "caption": "10 beautiful things from old Indian homes that quietly disappearing.",
-      "views": 25611,
+      "views": 25616,
       "reach": 15337,
       "likes": 442,
       "comments": 16,
@@ -168,7 +168,7 @@
       "type": "CAROUSEL_ALBUM",
       "posted": "2026-10-06T12:53:42+0000",
       "caption": "Old Bombay vs Mumbai today: 6 things our homes quietly lost.",
-      "views": 24829,
+      "views": 24834,
       "reach": 15199,
       "likes": 952,
       "comments": 9,
@@ -183,7 +183,7 @@
       "type": "CAROUSEL_ALBUM",
       "posted": "2026-10-07T13:23:07+0000",
       "caption": "Delhi’s sexiest room was on the roof.",
-      "views": 11704,
+      "views": 11706,
       "reach": 6091,
       "likes": 98,
       "comments": 5,
@@ -198,7 +198,7 @@
       "type": "CAROUSEL_ALBUM",
       "posted": "2026-11-05T16:24:48+0000",
       "caption": "Heard there’s a new electric diya out this Diwali.",
-      "views": 7421,
+      "views": 7427,
       "reach": 3595,
       "likes": 126,
       "comments": 21,
@@ -212,7 +212,7 @@
     "gender": [
       {
         "label": "Women",
-        "share": 46.5
+        "share": 46.4
       },
       {
         "label": "Men",
@@ -238,7 +238,7 @@
       },
       {
         "label": "35-44",
-        "share": 36.2
+        "share": 36.1
       },
       {
         "label": "45-54",
