@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-24T06:34:18Z",
+  "generated_at": "2026-12-25T06:45:41Z",
   "profile": {
     "username": "kothiclub",
     "name": "Kothi Club",
-    "followers": 70308,
+    "followers": 70590,
     "media_count": 41
   },
   "platforms": {
-    "instagram": 70308,
+    "instagram": 70590,
     "facebook": 94865,
     "youtube": null
   },
   "last_30_days": {
-    "views": 1905033,
-    "reach": 1473747,
-    "accounts_engaged": 77809,
-    "total_interactions": 91096
+    "views": 1978701,
+    "reach": 1531839,
+    "accounts_engaged": 81187,
+    "total_interactions": 94700
   },
   "averages": {
-    "reel_views": 175307,
-    "reel_reach": 136353,
-    "engagement_rate": 8.53,
-    "reel_shares": 2980,
+    "reel_views": 175544,
+    "reel_reach": 136506,
+    "engagement_rate": 8.52,
+    "reel_shares": 2982,
     "reels_counted": 12
   },
   "top_reels": [
@@ -31,13 +31,13 @@
       "type": "VIDEO",
       "posted": "2026-12-22T14:41:50+0000",
       "caption": "Virat Kohli built an 8-acre home with no television. On purpose.",
-      "views": 1670243,
-      "reach": 1351718,
-      "likes": 55499,
-      "comments": 119,
-      "saves": 9051,
-      "shares": 16630,
-      "interactions": 81930,
+      "views": 1739947,
+      "reach": 1405195,
+      "likes": 57573,
+      "comments": 121,
+      "saves": 9459,
+      "shares": 17459,
+      "interactions": 85274,
       "thumb": "media/17923883067469688.jpg"
     },
     {
@@ -46,13 +46,13 @@
       "type": "VIDEO",
       "posted": "2026-07-23T18:01:08+0000",
       "caption": "Virat Kohli built an 8-acre home with no television. On purpose.",
-      "views": 1586801,
-      "reach": 1239544,
-      "likes": 79435,
+      "views": 1587613,
+      "reach": 1239792,
+      "likes": 79441,
       "comments": 252,
-      "saves": 15718,
-      "shares": 34037,
-      "interactions": 130442,
+      "saves": 15725,
+      "shares": 34058,
+      "interactions": 130477,
       "thumb": "media/18157174870471807.jpg"
     },
     {
@@ -61,8 +61,8 @@
       "type": "VIDEO",
       "posted": "2026-07-06T15:06:25+0000",
       "caption": "This is a real middle-class Indian home watch what ₹0 of imagination can do. 🏠",
-      "views": 110762,
-      "reach": 81247,
+      "views": 110952,
+      "reach": 81350,
       "likes": 602,
       "comments": 12,
       "saves": 108,
@@ -76,13 +76,13 @@
       "type": "VIDEO",
       "posted": "2026-11-25T16:11:04+0000",
       "caption": "Sonam Kapoor put a steel balti inside her home, On purpose.",
-      "views": 85665,
-      "reach": 68133,
-      "likes": 1190,
+      "views": 85936,
+      "reach": 68362,
+      "likes": 1193,
       "comments": 44,
-      "saves": 418,
-      "shares": 550,
-      "interactions": 2240,
+      "saves": 419,
+      "shares": 551,
+      "interactions": 2246,
       "thumb": "media/18033943196880569.jpg"
     },
     {
@@ -91,13 +91,13 @@
       "type": "VIDEO",
       "posted": "2026-07-10T17:06:56+0000",
       "caption": "This room transformation ( Visually representing only )",
-      "views": 83617,
-      "reach": 55279,
-      "likes": 455,
+      "views": 83804,
+      "reach": 55421,
+      "likes": 456,
       "comments": 7,
       "saves": 102,
       "shares": 88,
-      "interactions": 655,
+      "interactions": 656,
       "thumb": "media/18014935712712827.jpg"
     },
     {
@@ -106,13 +106,13 @@
       "type": "VIDEO",
       "posted": "2026-11-26T17:27:50+0000",
       "caption": "Sonakshi Sinha hide her bed inside a wall. On purpose.",
-      "views": 68275,
-      "reach": 52133,
-      "likes": 1084,
+      "views": 68569,
+      "reach": 52604,
+      "likes": 1089,
       "comments": 20,
       "saves": 288,
-      "shares": 224,
-      "interactions": 1632,
+      "shares": 227,
+      "interactions": 1641,
       "thumb": "media/18127292690010493.jpg"
     }
   ],
@@ -123,13 +123,13 @@
       "type": "CAROUSEL_ALBUM",
       "posted": "2026-10-23T16:43:44+0000",
       "caption": "Saif Ali Khan bought back his own home. On purpose.",
-      "views": 912053,
+      "views": 912071,
       "reach": 603460,
-      "likes": 11021,
-      "comments": 80,
-      "saves": 2699,
+      "likes": 11024,
+      "comments": 79,
+      "saves": 2698,
       "shares": 2004,
-      "interactions": 15894,
+      "interactions": 15895,
       "thumb": "media/18128958244830058.jpg"
     },
     {
@@ -138,7 +138,7 @@
       "type": "CAROUSEL_ALBUM",
       "posted": "2026-10-13T17:00:13+0000",
       "caption": "Jackie Shroff built a forest inside his home. On purpose.",
-      "views": 179610,
+      "views": 179622,
       "reach": 120448,
       "likes": 2396,
       "comments": 49,
@@ -153,7 +153,7 @@
       "type": "CAROUSEL_ALBUM",
       "posted": "2026-07-12T16:32:04+0000",
       "caption": "10 beautiful things from old Indian homes that quietly disappearing.",
-      "views": 25693,
+      "views": 25702,
       "reach": 15452,
       "likes": 442,
       "comments": 16,
@@ -168,8 +168,8 @@
       "type": "CAROUSEL_ALBUM",
       "posted": "2026-10-06T12:53:42+0000",
       "caption": "Old Bombay vs Mumbai today: 6 things our homes quietly lost.",
-      "views": 24895,
-      "reach": 15245,
+      "views": 24901,
+      "reach": 15265,
       "likes": 952,
       "comments": 9,
       "saves": 309,
@@ -183,7 +183,7 @@
       "type": "CAROUSEL_ALBUM",
       "posted": "2026-10-07T13:23:07+0000",
       "caption": "Delhi’s sexiest room was on the roof.",
-      "views": 11772,
+      "views": 11779,
       "reach": 6157,
       "likes": 99,
       "comments": 5,
@@ -198,8 +198,8 @@
       "type": "CAROUSEL_ALBUM",
       "posted": "2026-11-05T16:24:48+0000",
       "caption": "Heard there’s a new electric diya out this Diwali.",
-      "views": 7624,
-      "reach": 3751,
+      "views": 7643,
+      "reach": 3764,
       "likes": 127,
       "comments": 21,
       "saves": 8,
@@ -212,11 +212,11 @@
     "gender": [
       {
         "label": "Women",
-        "share": 45.9
+        "share": 45.2
       },
       {
         "label": "Men",
-        "share": 40.7
+        "share": 41.4
       },
       {
         "label": "Not specified",
@@ -226,7 +226,7 @@
     "age": [
       {
         "label": "13-17",
-        "share": 1.0
+        "share": 1.1
       },
       {
         "label": "18-24",
@@ -234,7 +234,7 @@
       },
       {
         "label": "25-34",
-        "share": 34.0
+        "share": 33.8
       },
       {
         "label": "35-44",
@@ -282,11 +282,11 @@
     "countries": [
       {
         "label": "India",
-        "share": 54.7
+        "share": 54.9
       },
       {
         "label": "Pakistan",
-        "share": 12.1
+        "share": 11.9
       },
       {
         "label": "United States",
